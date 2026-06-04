@@ -3,18 +3,19 @@ import Typewriter from 'typewriter-effect'
 import { Form } from '../components/contactForm';
 import { Services } from '../components/services';
 import { Experience } from './about/experience';
+import { Link } from 'react-router-dom';
 
 export const Home = () => {
     return (
         <>
             <div className="flex flex-col lg:flex-row items-center justify-center bg-[#d7a94b] px-4 py-12 md:py-20 gap-8 lg:gap-16 overflow-hidden">
-                
+
                 <div className="relative w-full max-w-3xl order-2 lg:order-1 px-4 lg:px-8">
                     <div className="py-4 md:py-12">
 
                         <div className="mb-4 flex justify-start">
                             <div className="relative text-base md:text-lg text-slate-600 font-semibold tracking-wide">
-                                Hi, I'm 
+                                Hi, I'm
                             </div>
                         </div>
 
@@ -24,9 +25,9 @@ export const Home = () => {
                                     options={{
                                         strings: ['Zarfa Masood'],
                                         autoStart: true,
-                                        loop: true, 
-                                        delay: 30,   
-                                        cursor: '|', 
+                                        loop: true,
+                                        delay: 30,
+                                        cursor: '|',
                                     }}
                                 />
                             </h1>
@@ -43,12 +44,12 @@ export const Home = () => {
                                 >
                                     Download Resume
                                 </a>
-                                <a
-                                    href="#projects"
+                                <Link
+                                    to="/about"
                                     className="text-sm font-semibold text-slate-700 hover:text-black transition-colors"
                                 >
                                     Know more <span aria-hidden="true">→</span>
-                                </a>
+                                </Link>
                             </div>
                         </div>
 
@@ -56,10 +57,10 @@ export const Home = () => {
                 </div>
 
                 <div className="relative order-1 lg:order-2 flex justify-center items-center mt-6 lg:mt-0">
-                    <img 
-                        src={profilePicture} 
-                        alt="Hero Img" 
-                        className="w-56 h-56 sm:w-72 sm:h-72 lg:w-[400px] lg:h-[400px] object-cover rounded-full border-4 border-white/20 shadow-xl" 
+                    <img
+                        src={profilePicture}
+                        alt="Hero Img"
+                        className="w-56 h-56 sm:w-72 sm:h-72 lg:w-[400px] lg:h-[400px] object-cover rounded-full border-4 border-white/20 shadow-xl"
                     />
                 </div>
 
