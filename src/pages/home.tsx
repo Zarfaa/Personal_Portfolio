@@ -1,6 +1,5 @@
 import profilePicture from '../assets/Hero_Image.png';
 import Typewriter from 'typewriter-effect'
-import { About } from './about/about';
 import { Form } from '../components/contactForm';
 import { Services } from '../components/services';
 import { Experience } from './about/experience';
