@@ -22,45 +22,9 @@ import {
     SiMicrodotblog
 } from "react-icons/si";
 
+import {service} from "../assets/static_data"
+
 export const Services = () => {
-    const services = [
-        {
-            title: "Frontend Engineering",
-            features: [
-                "Build production-grade React & Next.js applications",
-                "Develop responsive and mobile-first interfaces",
-                "Create reusable component libraries",
-                "Implement state management with Redux & Context API",
-                "Optimize performance and Core Web Vitals",
-                "Integrate REST APIs and real-time WebSocket features",
-                "Ensure accessibility and SEO best practices",
-            ],
-        },
-        {
-            title: "Backend & System Architecture",
-            features: [
-                "Design scalable REST APIs using Node.js & Express",
-                "Build secure authentication with JWT & RBAC",
-                "Implement real-time systems using Socket.io",
-                "Design optimized MongoDB & PostgreSQL schemas",
-                "Create background jobs, queues, and caching layers",
-                "Integrate third-party APIs and payment gateways",
-                "Monitor application health and performance",
-            ],
-        },
-        {
-            title: "Full-Stack Product Development",
-            features: [
-                "Deliver complete MERN stack applications",
-                "Build admin dashboards and ERP-style systems",
-                "Develop SaaS platforms with multi-tenant architecture",
-                "Implement CI/CD and Docker deployment workflows",
-                "Create analytics dashboards and reporting systems",
-                "Automate business workflows and operations",
-                "Deploy scalable cloud-ready applications",
-            ],
-        },
-    ];
 
     const technologies = [
         {
@@ -113,7 +77,7 @@ export const Services = () => {
             <div className="flex flex-col items-center px-4">
 
                 <div className="flex flex-wrap justify-center gap-4 sm:gap-6 w-full">
-                    {services.map((service, index) => (
+                    {service.map((service, index) => (
                         <div
                             key={index}
                             className="bg-gray-300 rounded-2xl shadow-lg p-5 sm:p-6

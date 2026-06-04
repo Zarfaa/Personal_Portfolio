@@ -4,47 +4,48 @@ import { Form } from '../components/contactForm';
 import { Services } from '../components/services';
 import { Experience } from './about/experience';
 
-export const Home = ( ) => {
+export const Home = () => {
     return (
         <>
-            <div className="flex flex-row items-center justify-center bg-[#d7a94b]  my-2 gap-10">
-                <div className=" relative px-6 pt-14 lg:px-8">
-                    <div className="max-w-3xl py-24 sm:py-32 lg:py-40">
+            <div className="flex flex-col lg:flex-row items-center justify-center bg-[#d7a94b] px-4 py-12 md:py-20 gap-8 lg:gap-16 overflow-hidden">
+                
+                <div className="relative w-full max-w-3xl order-2 lg:order-1 px-4 lg:px-8">
+                    <div className="py-4 md:py-12">
 
-                        <div className="mb-6 flex justify-start">
-                            <div className="relative px-3 py-1 text-lg text-slate-500 font-medium">
+                        <div className="mb-4 flex justify-start">
+                            <div className="relative text-base md:text-lg text-slate-600 font-semibold tracking-wide">
                                 Hi, I'm 
                             </div>
                         </div>
 
                         <div className="text-left">
-                            <h1 className="text-5xl font-bold tracking-tight text-black">
+                            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-black min-h-[50px] md:min-h-[70px]">
                                 <Typewriter
                                     options={{
                                         strings: ['Zarfa Masood'],
                                         autoStart: true,
-                                        loop: true, // Set to true if you want it to erase and re-type infinitely
-                                        delay: 30,   // Speed of typing in milliseconds (lower is faster)
-                                        cursor: '|', // The blinking cursor character
+                                        loop: true, 
+                                        delay: 30,   
+                                        cursor: '|', 
                                     }}
                                 />
                             </h1>
 
-                            <p className="mt-6 text-lg font-medium text-pretty text-slate-600 dark:text-gray-400 sm:text-xl/8 max-w-2xl">
+                            <p className="mt-4 text-base sm:text-lg md:text-xl font-medium text-pretty text-slate-700 max-w-2xl leading-relaxed">
                                 Full-Stack Engineer | Next.js · NestJS · Built Microservices-Based Platform with Monorepo Architecture | 2+ Years of Experience Delivering Scalable Software Solutions | Open to Product Engineering Roles
                             </p>
 
-                            <div className="mt-10 flex items-center justify-start gap-x-6">
+                            <div className="mt-8 flex flex-wrap items-center justify-start gap-4">
                                 <a
                                     href="/resume.pdf"
                                     download
-                                    className="rounded-full bg-black px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 transition-all"
+                                    className="rounded-full bg-black px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-neutral-800 transition-all text-center"
                                 >
                                     Download Resume
                                 </a>
                                 <a
                                     href="#projects"
-                                    className="text-sm/6 font-semibold text-slate-600 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white transition-colors"
+                                    className="text-sm font-semibold text-slate-700 hover:text-black transition-colors"
                                 >
                                     Know more <span aria-hidden="true">→</span>
                                 </a>
@@ -53,13 +54,20 @@ export const Home = ( ) => {
 
                     </div>
                 </div>
-                <div className="relative px-3 pt-14 lg:px-8">
-                    <img src={profilePicture} alt="Hero Img" className="w-md h-2xl rounded-full" />
+
+                <div className="relative order-1 lg:order-2 flex justify-center items-center mt-6 lg:mt-0">
+                    <img 
+                        src={profilePicture} 
+                        alt="Hero Img" 
+                        className="w-56 h-56 sm:w-72 sm:h-72 lg:w-[400px] lg:h-[400px] object-cover rounded-full border-4 border-white/20 shadow-xl" 
+                    />
                 </div>
+
             </div>
+
             <Experience />
             <Services />
             <Form />
         </>
-    )
-}
+    );
+};

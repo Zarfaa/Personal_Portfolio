@@ -1,7 +1,7 @@
 export const Form = () => {
     return (
         <section className="min-h-screen bg-gray-100 px-4 py-16">
-            
+
             {/* Heading */}
             <div className="mb-10 text-center">
                 <h2 className="text-5xl font-bold font-[Roboto] underline underline-offset-4 decoration-[#d7a94b]">
@@ -18,11 +18,14 @@ export const Form = () => {
                 <form
                     name="contact"
                     method="POST"
+                    action="/"
                     data-netlify="true"
+                    data-netlify-honeypot="bot-field"
                     className="w-full max-w-2xl bg-gray-300 shadow-2xl rounded-2xl p-8 space-y-6 transition-all duration-300 hover:shadow-[0_20px_60px_rgba(0,0,0,0.15)]"
                 >
-                    {/* Required hidden input for Netlify */}
+
                     <input type="hidden" name="form-name" value="contact" />
+                    <input type="hidden" name="bot-field" />
 
                     {/* Full Name */}
                     <div>
