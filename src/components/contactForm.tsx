@@ -76,7 +76,7 @@ export const Form = () => {
                         <textarea
                             id="message"
                             name="message"
-                            rows="5"
+                            rows={5}
                             placeholder="Write your message..."
                             required
                             className="mt-2 w-full rounded-xl border border-white px-4 py-3 text-gray-900 outline-none transition-all duration-300 focus:border-[#d7a94b] focus:ring-4 focus:ring-[#d7a94b]/20 resize-none"
